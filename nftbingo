@@ -1,0 +1,67 @@
+# 🎲 NFTBingo | Web3-Powered Bingo Hall
+
+<p align="center">
+  <img src="[LINK_TO_YOUR_BANNER_IMAGE]" alt="NFTBingo Banner" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Network-Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Live-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Community-Active-blue?style=for-the-badge&logo=discord" />
+</p>
+
+---
+
+## 💎 The Vision
+**Own. Play. Win. Earn.** NFTBingo is a revolutionary Web3 gaming platform where your bingo cards are more than just numbers—they are digital assets. We bridge the gap between traditional gaming and decentralized finance through high-stakes, live-action Bingo halls on the Solana blockchain.
+
+### ⚡ Key Features
+* **True Ownership:** Mint your Bingo cards as NFTs and use them to enter live matches.
+* **Live Engagement:** Regular "Project Spaces" and live games hosted at 3PM CST / 9PM WAT.
+* **Instant Rewards:** Win crypto and rare prizes directly to your SPL-compatible wallet.
+* **Community Driven:** A thriving ecosystem of over 1,700+ followers and a dedicated Solana-based community.
+
+---
+
+## 🎨 Project Aesthetic
+The project utilizes a **high-contrast, dark-mode** design language inspired by the Solana ecosystem.
+
+| **Web3 Integration** | **Mobile Experience** |
+| :---: | :---: |
+| <img src="[LINK_TO_SOLANA_LOGO_DETAIL]" width="300" /> | <img src="[LINK_TO_MOBILE_SCREENSHOT]" width="250" /> |
+| *Seamless Wallet Connect* | *Optimized for On-The-Go Play* |
+
+---
+
+## 🛠 Tech Stack
+* **Blockchain:** Solana (SPL Tokens & NFTs)
+* **Front-End:** React.js / Next.js
+* **Styling:** Tailwind CSS (Dark Theme focus)
+* **Real-time:** WebSockets for live bingo calls
+* **Community:** Discord & X (Twitter) API integrations
+
+---
+
+## 📅 Roadmap & Events
+> **📌 Pinned Event:** We go LIVE every Saturday!
+> * **Time:** 3PM CST | 9PM WAT
+> * **Location:** [NFTBingo.net](https://NFTBingo.net)
+
+- [x] Genesis NFT Mint
+- [x] Community Hall Launch
+- [ ] Multi-chain Expansion
+- [ ] Tournament Leaderboards
+
+---
+
+## 🔗 Connect With Us
+* **Website:** [NFTBingo.net](https://nftbingo.net)
+* **Twitter:** [@0xNFTBingo](https://twitter.com/0xNFTBingo)
+* **Discord:** [Join the Hall](https://nftbingo.net/discord)
+
+---
+
+<p align="center">
+  Built with ❤️ for the Web3 Gaming Community.
+</p>
+
